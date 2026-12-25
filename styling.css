@@ -1,0 +1,158 @@
+/*====General Page Styling ====*/
+body{
+font-family:'Times New Roman', Times, serif;
+background:#fdfbd4;
+color: #2c3e50;
+margin: 0 20px;
+padding: 10px;
+line-height: 1.6;
+font-size:1.5em;
+}
+/*==== Main Heading ====*/
+h1{
+    text-align: center;
+    color:#1a3c5e;
+    font-family: 'Georgia',serif;
+    padding:30px 0 10px;
+    border-bottom: 3px solid orange;
+    border-left:dotted;
+    border-right:DASHED;
+    border-top:solid;
+    background-color: #ce8946;
+}
+/*=== Navigation Menu ===*/
+nav{
+    background: #1a3c5e;
+    padding: 12px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    text-align: center;
+}
+nav a{
+color: #fff;
+text-decoration: none;
+margin:0 15px;
+font-weight: bold;
+transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #c9a227;
+    text-decoration: underline;
+}
+/*=== Section Styling ===*/
+section{
+    background:#fff;
+    max-width: 1500px;
+    margin: 75px auto;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08) ;
+    margin: 20px 0;
+}
+/*=== Section Headings ===*/
+h2,h3 {
+    color:#1a3c5e;
+    font-family: 'Georgia', serif;
+    padding-bottom:6px;
+    transition: color 0.3s ease;
+}
+h2:hover,h3:hover{
+color:#c9a227;
+}
+/*=== Profile & Career/Hobby images===*/
+.profile-img{
+    display: block;
+    margin: 20px auto 15px;
+    width: 300px;
+    height:300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #c9a227;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor: pointer; 
+}
+
+.profile-img:hover {
+    transform: scale(1.2);
+    transition: transform 0.5s ease;
+}
+/*Image of career and hobbies*/
+img.icon{
+width: 120px;
+border-radius: 8px;
+margin:20PX 0;
+transition: transform 0.3s ease;
+}
+img.icon:hover {
+    transform: scale(1.05);
+}
+/*=== lists ===*/
+ul{
+    padding-left: 20px;
+}
+li {
+margin-bottom: 6px;
+}
+/*===Inspirational Quote===*/
+blockquote{
+    position:relative;
+    font-family:'Georgia',serif ;
+    font-style: italic;
+    font-size: 1.2em;
+    color:#444;
+    background:#f9f6f0;
+    border-left:5px solid #c9a227;
+    margin:30px auto;
+    padding: 20px 40px;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1)
+}
+blockquote::before{
+    content:"\201C";
+    font-size: 3em;
+    color:#c9a227;
+    position: absolute;
+    left:10px;
+    top:10px;
+}
+blockquote footer{
+    margin-top:10px;
+    font-size:1em;
+    text-align:right;
+    color:#777;
+    font-style:normal;
+}
+/*==links==*/
+a{
+    color:#127be5;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+    color:#C9a227;
+}
+/*=== Footer/Contact ===*/
+footer {
+    text-align:center;
+    padding:20px;
+    color:#777;
+    font-size:1em;
+}
+#career img{
+margin:20px;
+border-top:#c6621b;
+border-bottom:#c6621b;
+border-left:  #c6621b;
+border-right:#c6621b;
+border-radius: 10px;
+}
+#hobbies img{
+margin:20px;
+border-top:#c6621b;
+border-bottom: #c6621b;
+border-left: #c6621b;
+border-right: #c6621b;
+border-radius: 10px;
+}
